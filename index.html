@@ -9,6 +9,7 @@
 <meta name="author" content="Hanif Maz">
 <meta name="theme-color" content="#071633">
 <link rel="canonical" href="https://dailyupgradeai.com/">
+<link rel="alternate" type="application/rss+xml" title="Daily Upgrade AI RSS Feed" href="/feed.xml">
 <link rel="icon" href="/assets/profile.jpg" type="image/jpeg">
 <link rel="apple-touch-icon" href="/assets/profile.jpg">
 <meta property="og:type" content="website">
@@ -66,13 +67,52 @@ footer{border-top:1px solid var(--line);padding:44px 0;color:var(--muted)}footer
 .page-hero{padding:72px 0 24px}.breadcrumb{color:var(--muted);font-weight:700;font-size:.92rem}.breadcrumb a{color:var(--orange);text-decoration:none}
 .prompt-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;margin-top:18px}.prompt-card code{display:block;white-space:pre-wrap;font-family:inherit;background:var(--soft);border-radius:14px;padding:18px;margin-top:14px;color:var(--ink)}
 .cta-band{background:linear-gradient(150deg,var(--navy),var(--navy2));color:var(--cream);border-radius:28px;padding:44px;text-align:center;box-shadow:var(--shadow)}.cta-band p{color:#c9d4ea}
+
+.article-wrap{max-width:820px;margin:auto}
+.article-wrap p{color:var(--muted);font-size:1.05rem}
+.article-wrap h2{margin:44px 0 14px;font-size:clamp(1.6rem,3.4vw,2.2rem)}
+.article-wrap ul,.article-wrap ol{color:var(--muted);padding-left:22px}
+.article-wrap li{margin:8px 0}
+.article-wrap a{color:var(--orange);font-weight:700}
+.byline{color:var(--muted);font-weight:700;margin:18px 0 6px}
+.tag{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:800;font-size:.82rem;color:var(--orange)}
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}@media(max-width:860px){.news-grid{grid-template-columns:1fr}}
+.news-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;transition:.2s}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-card p{color:var(--muted)}
+.news-card a{font-weight:800;color:var(--orange);text-decoration:none}
+.news-card .meta{font-size:.88rem;font-weight:700;color:var(--muted);margin:10px 0}
+.table-wrap{overflow-x:auto;margin-top:28px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+table.compare{width:100%;border-collapse:collapse;min-width:680px}
+table.compare th,table.compare td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+table.compare th{font-family:Archivo,sans-serif;background:var(--soft)}
+table.compare td{color:var(--muted)}
+table.compare td:first-child{font-weight:800;color:var(--ink)}
+.copy-btn{margin-top:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 16px;font-weight:800;cursor:pointer;font-family:inherit}
+.copy-btn:hover{border-color:var(--orange);color:var(--orange)}
+.cat-head{margin-top:56px}
+.search-box{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.search-box input{flex:1;min-width:240px;min-height:56px;border:1.5px solid var(--line);border-radius:14px;padding:14px 18px;font-size:1.05rem;font-family:inherit;background:var(--card);color:var(--ink)}
+.search-box input:focus{outline:2px solid var(--orange);outline-offset:2px}
+#results{margin-top:28px;display:grid;gap:14px}
+.result{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.result p{color:var(--muted);margin:6px 0 0}
+.result a{font-weight:800;color:var(--orange);text-decoration:none}
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:linear-gradient(120deg,var(--navy),var(--navy2));color:var(--cream);box-shadow:0 -12px 34px rgba(7,22,51,.28)}
+.sticky-bar .inner{width:min(1140px,100% - 40px);margin:auto;display:flex;align-items:center;gap:16px;padding:12px 0}
+.sticky-bar p{margin:0;font-weight:800}
+.sticky-bar .sub-btn{background:linear-gradient(135deg,var(--orange),#ff9a3d);color:#fff;text-decoration:none;font-weight:800;border-radius:11px;padding:10px 20px;margin-left:auto;white-space:nowrap}
+.sticky-bar .dismiss{background:transparent;border:1px solid rgba(255,246,232,.45);color:var(--cream);border-radius:11px;width:40px;height:40px;font-size:1.05rem;cursor:pointer;flex:none}
+@media(max-width:640px){.sticky-bar p{font-size:.92rem}.sticky-bar .sub-btn{padding:10px 14px}}
+body.has-sticky{padding-bottom:76px}
+.related-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:24px}@media(max-width:760px){.related-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="/"><img src="/assets/profile.jpg" alt="Daily Upgrade AI logo" width="40" height="40">Daily Upgrade <b>AI</b></a>
 <nav class="nav-links" aria-label="Main">
-<a href="/#newsletter">Newsletter</a><a href="/ai-tools.html">AI Tools</a><a href="/prompts.html">Prompts</a><a href="/sponsor.html">Sponsor</a><a href="/about.html">About</a>
+<a href="/#newsletter">Newsletter</a><a href="/news.html">News</a><a href="/ai-tools.html">AI Tools</a><a href="/prompts.html">Prompts</a><a href="/sponsor.html">Sponsor</a><a href="/about.html">About</a><a href="/search.html">Search</a>
 <a class="cta" href="https://thedailyupgradeai.substack.com/">Join free</a></nav></div></header>
 
 <main>
@@ -111,6 +151,22 @@ footer{border-top:1px solid var(--line);padding:44px 0;color:var(--muted)}footer
 <a href="https://thedailyupgradeai.substack.com/p/ai-is-getting-cheaper-faster-and">AI Is Getting Cheaper, Faster and Closer to You</a> &nbsp;·&nbsp;
 <a href="https://thedailyupgradeai.substack.com/archive">Browse all past issues</a></p>
 </div></div></section>
+
+<section id="articles"><div class="wrap">
+<p class="eyebrow">Latest articles</p><h2>AI guides beginners love</h2>
+<p class="lead">Step by step guides on the best AI tools, prompts, agents and practical uses at work, in study and in business.</p>
+<div class="grid"><article class="card"><span class="tag">AI Tools</span>
+<h3 style="margin-top:14px">Best AI Tools for Beginners in 2027: A Complete Starter Guide</h3><p>Start with the best AI tools for beginners. Compare ChatGPT, Claude, Gemini, Perplexity, NotebookLM and Canva AI, and learn what to use first.</p>
+<a href="/articles/best-ai-tools-for-beginners.html">Read the guide</a></article><article class="card"><span class="tag">Content Creation</span>
+<h3 style="margin-top:14px">How to Use AI for Content Creation and Social Media</h3><p>Learn how to use AI for content creation and social media. Plan ideas, draft posts, design visuals, and stay consistent without losing your own voice.</p>
+<a href="/articles/ai-for-content-creation.html">Read the guide</a></article><article class="card"><span class="tag">Guides</span>
+<h3 style="margin-top:14px">Prompt Engineering for Beginners: A Simple Guide</h3><p>Prompt engineering for beginners, explained simply. Learn a clear formula, see good and weak examples, and copy prompts you can use for work and study.</p>
+<a href="/articles/prompt-engineering-for-beginners.html">Read the guide</a></article><article class="card"><span class="tag">Comparisons</span>
+<h3 style="margin-top:14px">ChatGPT vs Claude vs Gemini: Which AI Should Beginners Use?</h3><p>ChatGPT vs Claude vs Gemini for beginners. See strengths, best uses and a simple way to choose the right AI assistant for writing, study and work.</p>
+<a href="/articles/chatgpt-vs-claude-vs-gemini.html">Read the guide</a></article></div>
+<div class="btn-row"><a class="btn btn-dark" href="/news.html">Browse all AI news and guides</a>
+<a class="btn" href="/search.html">Search the site</a></div>
+</div></section>
 
 <section id="tools"><div class="wrap">
 <p class="eyebrow">Tools we cover</p><h2>AI tools beginners actually use</h2>
@@ -175,7 +231,20 @@ footer{border-top:1px solid var(--line);padding:44px 0;color:var(--muted)}footer
 </main>
 <footer><div class="wrap">
 <strong>Daily Upgrade AI</strong> · Learn AI. Work Smarter. Upgrade Daily.
-<div class="links"><a href="/">Home</a><a href="/ai-tools.html">AI Tools</a><a href="/prompts.html">AI Prompts</a><a href="/sponsor.html">Sponsor</a><a href="/about.html">About</a><a href="https://thedailyupgradeai.substack.com/">Newsletter</a><a href="https://www.youtube.com/@dailyupgradeaii">YouTube</a><a href="https://x.com/Hanif_Mazz">X</a><a href="https://www.linkedin.com/in/hanifmaz/">LinkedIn</a><a href="https://github.com/dailyupgradeai">GitHub</a></div>
+<div class="links"><a href="/">Home</a><a href="/news.html">AI News</a><a href="/ai-tools.html">AI Tools</a><a href="/prompts.html">AI Prompts</a><a href="/sponsor.html">Sponsor</a><a href="/about.html">About</a><a href="/search.html">Search</a><a href="/feed.xml">RSS</a><a href="https://thedailyupgradeai.substack.com/">Newsletter</a><a href="https://www.youtube.com/@dailyupgradeaii">YouTube</a><a href="https://x.com/Hanif_Mazz">X</a><a href="https://www.linkedin.com/in/hanifmaz/">LinkedIn</a><a href="https://github.com/dailyupgradeai">GitHub</a></div>
 © 2026 Daily Upgrade AI · dailyupgradeai.com
 </div></footer>
+
+<div class="sticky-bar" id="stickyBar" hidden>
+<div class="inner"><p>Join 2,360 readers. Free daily AI brief.</p>
+<a class="sub-btn" href="https://thedailyupgradeai.substack.com/">Subscribe free</a>
+<button class="dismiss" id="stickyDismiss" aria-label="Dismiss subscribe bar" type="button">&#10005;</button></div></div>
+<script>
+(function(){try{if(localStorage.getItem("dua-sticky-dismissed")==="1"){return;}}catch(e){}
+var bar=document.getElementById("stickyBar");if(!bar){return;}
+bar.hidden=false;document.body.classList.add("has-sticky");
+document.getElementById("stickyDismiss").addEventListener("click",function(){
+bar.hidden=true;document.body.classList.remove("has-sticky");
+try{localStorage.setItem("dua-sticky-dismissed","1");}catch(e){}});})();
+</script>
 </body></html>

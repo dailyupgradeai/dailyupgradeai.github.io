@@ -42,7 +42,7 @@ header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 9
 .nav{display:flex;align-items:center;gap:16px;padding:12px 0}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Archivo,sans-serif;font-weight:900;font-size:1.05rem}
 .brand img{width:40px;height:40px;border-radius:10px;object-fit:cover}.brand b{color:var(--orange)}
 .nav-links{margin-left:auto;display:flex;gap:2px;align-items:center;flex-wrap:wrap}.nav-links a{text-decoration:none;font-weight:700;padding:9px 12px;border-radius:9px;color:var(--muted)}.nav-links a:hover{color:var(--ink);background:var(--soft)}
-.nav-links a.cta{background:var(--orange);color:#fff}@media(max-width:980px){.nav-links a:not(.cta){display:none}}
+.nav-links a.cta{background:var(--orange);color:#fff}@media(max-width:980px){.nav{flex-wrap:wrap}.nav-links{order:3;width:100%;margin-left:0;flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}.nav-links a{white-space:nowrap;padding:8px 10px}}
 .hero{position:relative;overflow:hidden;padding:92px 0 72px;text-align:center;color:var(--cream);background:radial-gradient(800px 380px at 50% -10%,rgba(245,130,32,.45),transparent 65%),linear-gradient(160deg,var(--navy),var(--navy2) 55%,#12306e)}
 .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(500px 220px at 85% 20%,rgba(255,178,107,.25),transparent),radial-gradient(420px 200px at 10% 90%,rgba(245,130,32,.18),transparent);pointer-events:none}
 .hero .wrap{position:relative}.hero .sub{color:#d7e0f2;font-size:clamp(1.05rem,2.4vw,1.3rem);max-width:760px;margin:24px auto 0}
@@ -160,12 +160,12 @@ body.has-sticky{padding-bottom:76px}
 </main>
 <footer><div class="wrap">
 <strong>Daily Upgrade AI</strong> · Learn AI. Work Smarter. Upgrade Daily.
-<div class="links"><a href="/">Home</a><a href="/news.html">AI News</a><a href="/ai-tools.html">AI Tools</a><a href="/prompts.html">AI Prompts</a><a href="/sponsor.html">Sponsor</a><a href="/about.html">About</a><a href="/search.html">Search</a><a href="/feed.xml">RSS</a><a href="https://thedailyupgradeai.substack.com/">Newsletter</a><a href="https://www.youtube.com/@dailyupgradeaii">YouTube</a><a href="https://x.com/Hanif_Mazz">X</a><a href="https://www.linkedin.com/in/hanifmaz/">LinkedIn</a><a href="https://github.com/dailyupgradeai">GitHub</a></div>
+<div class="links"><a href="/">Home</a><a href="/news.html">AI News</a><a href="/ai-tools.html">AI Tools</a><a href="/prompts.html">AI Prompts</a><a href="/sponsor.html">Sponsor</a><a href="/about.html">About</a><a href="/search.html">Search</a><a href="/feed.xml">RSS</a><a href="https://thedailyupgradeai.substack.com/">Newsletter</a><a href="https://www.youtube.com/@dailyupgradeaii">YouTube</a><a href="https://x.com/Hanif_Mazz">X</a><a href="https://www.linkedin.com/in/hanifmaz/">LinkedIn</a><a href="https://github.com/dailyupgradeai">GitHub</a><a href="https://www.facebook.com/profile.php?id=61597547561043">Facebook</a><a href="https://www.reddit.com/r/DailyUpgradeAI/">Reddit</a></div>
 © 2026 Daily Upgrade AI · dailyupgradeai.com
 </div></footer>
 
 <div class="sticky-bar" id="stickyBar" hidden>
-<div class="inner"><p>Join 2,360 readers. Free daily AI brief.</p>
+<div class="inner"><p>Join 2,000+ readers. Free daily AI brief.</p>
 <a class="sub-btn" href="https://thedailyupgradeai.substack.com/">Subscribe free</a>
 <button class="dismiss" id="stickyDismiss" aria-label="Dismiss subscribe bar" type="button">&#10005;</button></div></div>
 <script>

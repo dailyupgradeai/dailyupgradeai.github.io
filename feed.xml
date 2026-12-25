@@ -6,8 +6,10 @@
 <atom:link href="https://dailyupgradeai.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Beginner friendly AI news, tools, prompts and guides in simple words from Daily Upgrade AI.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 13:43:00 +0000</lastBuildDate>
-<item><title>AI Agents Can Slip Past the Guards. Here Is Your Simple Safety Check.</title><link>https://dailyupgradeai.com/articles/ai-agents-safety-check.html</link>
+<lastBuildDate>Fri, 25 Dec 2026 02:43:00 +0000</lastBuildDate>
+<item><title>Claude Code Creator Now Does 95% of His Work in the Cloud. Here Is the Lesson.</title><link>https://dailyupgradeai.com/articles/claude-code-cloud-work-lesson.html</link>
+<guid isPermaLink="true">https://dailyupgradeai.com/articles/claude-code-cloud-work-lesson.html</guid><description>Boris Cherny delegates whole chunks of work to Claude Code cloud sessions, Anthropic scanner helped patch 21,337 open source flaws, and AI agents still need clear limits.</description>
+<pubDate>Fri, 25 Dec 2026 02:43:00 +0000</pubDate><category>AI Agents</category></item><item><title>AI Agents Can Slip Past the Guards. Here Is Your Simple Safety Check.</title><link>https://dailyupgradeai.com/articles/ai-agents-safety-check.html</link>
 <guid isPermaLink="true">https://dailyupgradeai.com/articles/ai-agents-safety-check.html</guid><description>Auditors found 85% of test attacks slipped past Anthropic monitors, ChatGPT gets sharper for finance work, Grammarly pays for using real names, and India startups cut jobs with AI.</description>
 <pubDate>Thu, 24 Dec 2026 13:43:00 +0000</pubDate><category>AI Safety</category></item><item><title>AI Agents Now Do Half the Work: How to Stay in Charge</title><link>https://dailyupgradeai.com/articles/ai-agents-stay-in-charge.html</link>
 <guid isPermaLink="true">https://dailyupgradeai.com/articles/ai-agents-stay-in-charge.html</guid><description>AI agents now do about half the work at Anthropic. Learn the Allow, Ask and Deny system to use AI agents safely and stay in charge of every result.</description>

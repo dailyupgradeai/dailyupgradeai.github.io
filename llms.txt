@@ -6,6 +6,7 @@
 - [Daily Upgrade AI home](https://dailyupgradeai.com/): Learn AI tools, prompts and daily AI news.
 - [AI News and Guides](https://dailyupgradeai.com/news.html): Latest AI news explainers and beginner guides.
 - [AI Tools Radar Directory](https://dailyupgradeai.com/tools/): 30 hand-checked AI tools for beginners with free plan, pricing and beginner score.
+- [Submit Your AI Tool](https://dailyupgradeai.com/submit/): Free, $10 priority and $49 featured AI tool listings.
 - [Best AI Tools for Beginners](https://dailyupgradeai.com/ai-tools.html): Compare ChatGPT, Claude, Gemini and more.
 - [Free AI Prompts](https://dailyupgradeai.com/prompts.html): Copy-ready prompts for ChatGPT, Claude and Gemini.
 - [About Hanif Maz](https://dailyupgradeai.com/about.html): Founder of Daily Upgrade AI.

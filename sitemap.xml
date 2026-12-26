@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://dailyupgradeai.com/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://dailyupgradeai.com/news.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://dailyupgradeai.com/news.html</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
 <url><loc>https://dailyupgradeai.com/ai-tools.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>https://dailyupgradeai.com/prompts.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://dailyupgradeai.com/sponsor.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>https://dailyupgradeai.com/about.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://dailyupgradeai.com/search.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
 <url><loc>https://dailyupgradeai.com/articles/best-ai-tools-for-beginners.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://dailyupgradeai.com/articles/ai-for-content-creation.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://dailyupgradeai.com/articles/prompt-engineering-for-beginners.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

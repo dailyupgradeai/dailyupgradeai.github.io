@@ -37,3 +37,45 @@
 
 ## Topics
 Learn AI, best AI tools for beginners, free AI tools, ChatGPT prompts, Claude, Gemini, AI agents, prompt engineering, daily AI news.
+
+## AI tool categories
+- [Best Writing AI Tools](https://dailyupgradeai.com/tools/category/writing/): AI writing tools for emails, documents, ideas, editing and everyday work. Compare beginner score, free plan and best first use.
+- [Best Study AI Tools](https://dailyupgradeai.com/tools/category/study/): AI study and research tools for students and researchers. Summarise notes, search with sources and learn faster with clear checks.
+- [Best Images AI Tools](https://dailyupgradeai.com/tools/category/images/): AI image and design tools for posters, social graphics and creative work. Compare free plans, beginner score and best first design.
+- [Best Meetings AI Tools](https://dailyupgradeai.com/tools/category/meetings/): AI meeting tools for transcripts, summaries and action items. Compare free plans and choose the best fit for your calls.
+- [Best Video AI Tools](https://dailyupgradeai.com/tools/category/video/): AI video, voice, music and editing tools for Shorts, Reels and YouTube. Compare beginner score, free plan and best first project.
+- [Best Business AI Tools](https://dailyupgradeai.com/tools/category/business/): AI business tools for notes, presentations, documents and team work. Save time on admin, planning and clear communication.
+- [Best Automation AI Tools](https://dailyupgradeai.com/tools/category/automation/): AI automation tools to connect apps and remove repetitive work. Start with one safe workflow and keep a human check.
+- [Best Coding AI Tools](https://dailyupgradeai.com/tools/category/coding/): AI coding tools for beginners and builders. Write, fix and understand code, then build small apps in the browser or editor.
+
+## AI tool guides
+- [ChatGPT for Beginners](https://dailyupgradeai.com/tools/chatgpt/): All-round AI assistant for writing, ideas, coding help and daily work. Beginner score 5 of 5, free plan.
+- [Claude for Beginners](https://dailyupgradeai.com/tools/claude/): Careful long-form writing, documents, analysis and coding help. Beginner score 5 of 5, free plan.
+- [Gemini for Beginners](https://dailyupgradeai.com/tools/gemini/): Google AI assistant for writing, research and work inside Google apps. Beginner score 5 of 5, free plan.
+- [Perplexity for Beginners](https://dailyupgradeai.com/tools/perplexity/): AI search with sources for fast research and fact checking. Beginner score 5 of 5, free plan.
+- [NotebookLM for Beginners](https://dailyupgradeai.com/tools/notebooklm/): Turn your notes and PDFs into summaries, questions and audio lessons. Beginner score 5 of 5, free plan.
+- [Canva AI for Beginners](https://dailyupgradeai.com/tools/canva-ai/): Design posts, presentations and graphics with AI help. Beginner score 5 of 5, free plan.
+- [Otter.ai for Beginners](https://dailyupgradeai.com/tools/otter-ai/): Record meetings and get transcripts, summaries and action items. Beginner score 4 of 5, free plan.
+- [ElevenLabs for Beginners](https://dailyupgradeai.com/tools/elevenlabs/): Realistic AI voices for videos, narration and audio content. Beginner score 4 of 5, free plan.
+- [Runway for Beginners](https://dailyupgradeai.com/tools/runway/): Create and edit AI video clips from text and images. Beginner score 3 of 5, limited free.
+- [CapCut for Beginners](https://dailyupgradeai.com/tools/capcut/): Edit Shorts and Reels with captions, effects and AI tools. Beginner score 5 of 5, free plan.
+- [Notion AI for Beginners](https://dailyupgradeai.com/tools/notion-ai/): Notes, docs and project pages with AI writing and summaries. Beginner score 4 of 5, paid add-on.
+- [Grammarly for Beginners](https://dailyupgradeai.com/tools/grammarly/): Fix grammar, clarity and tone in emails and documents. Beginner score 5 of 5, free plan.
+- [Leonardo AI for Beginners](https://dailyupgradeai.com/tools/leonardo-ai/): Generate images, illustrations and design assets with control. Beginner score 4 of 5, free plan.
+- [Ideogram for Beginners](https://dailyupgradeai.com/tools/ideogram/): AI images with readable text for posters and social graphics. Beginner score 4 of 5, free plan.
+- [Suno for Beginners](https://dailyupgradeai.com/tools/suno/): Create songs and background music from a simple prompt. Beginner score 5 of 5, free plan.
+- [Descript for Beginners](https://dailyupgradeai.com/tools/descript/): Edit video and podcasts by editing the transcript text. Beginner score 4 of 5, free plan.
+- [Gamma for Beginners](https://dailyupgradeai.com/tools/gamma/): Make presentations, documents and simple websites with AI. Beginner score 5 of 5, free plan.
+- [Make for Beginners](https://dailyupgradeai.com/tools/make/): Connect apps and automate repetitive work without heavy coding. Beginner score 3 of 5, free plan.
+- [n8n for Beginners](https://dailyupgradeai.com/tools/n8n/): Build AI workflows and automations with flexible control. Beginner score 3 of 5, self-host / paid.
+- [Zapier for Beginners](https://dailyupgradeai.com/tools/zapier/): Connect thousands of apps and automate everyday tasks. Beginner score 4 of 5, free plan.
+- [Cursor for Beginners](https://dailyupgradeai.com/tools/cursor/): AI code editor that helps write, fix and understand code. Beginner score 4 of 5, free plan.
+- [Replit for Beginners](https://dailyupgradeai.com/tools/replit/): Build and run apps in the browser with AI coding help. Beginner score 4 of 5, free plan.
+- [Poe for Beginners](https://dailyupgradeai.com/tools/poe/): Try many AI chatbots and models in one place. Beginner score 5 of 5, free plan.
+- [Fireflies.ai for Beginners](https://dailyupgradeai.com/tools/fireflies-ai/): AI meeting notes, transcripts and searchable conversations. Beginner score 4 of 5, free plan.
+- [Tactiq for Beginners](https://dailyupgradeai.com/tools/tactiq/): Live meeting transcripts and summaries for online calls. Beginner score 4 of 5, free plan.
+- [Krea AI for Beginners](https://dailyupgradeai.com/tools/krea-ai/): Generate and enhance images and video with real-time controls. Beginner score 4 of 5, free plan.
+- [Freepik AI for Beginners](https://dailyupgradeai.com/tools/freepik-ai/): AI images, video and design assets in one creative suite. Beginner score 4 of 5, free plan.
+- [Pika for Beginners](https://dailyupgradeai.com/tools/pika/): Turn ideas and images into short AI video clips. Beginner score 4 of 5, free plan.
+- [HeyGen for Beginners](https://dailyupgradeai.com/tools/heygen/): AI avatar videos and video translation for business content. Beginner score 4 of 5, limited free.
+- [Midjourney for Beginners](https://dailyupgradeai.com/tools/midjourney/): High-quality AI art and images with a distinctive style. Beginner score 3 of 5, no free plan.

@@ -3,6 +3,7 @@
 > Learn AI. Work Smarter. Upgrade Daily. Practical AI news, tools, prompts and guides in simple words for worldwide professionals, students, creators and beginners. Founded by Hanif Maz.
 
 ## Key pages
+- [AI Agent Skill Files: Safety Check](https://dailyupgradeai.com/articles/ai-agents-skill-file-check.html)
 - [About Daily Upgrade AI and Hanif Maz | Learn AI in Simple Words](https://dailyupgradeai.com/about.html)
 - [Best AI Tools for Beginners | ChatGPT, Claude, Gemini and More](https://dailyupgradeai.com/ai-tools.html)
 - [AI Agents Can Slip Past the Guards. Here Is Your Simple Safety Check. | Daily Upgrade AI](https://dailyupgradeai.com/articles/ai-agents-safety-check.html)

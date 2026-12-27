@@ -18,6 +18,7 @@
 - [Newsletter Sponsor Template](https://dailyupgradeai.com/assets/downloads/newsletter-sponsor-template.md): Free sponsor headline, body, call to action and placement rules template.
 
 ## Latest articles
+- [Gemini Gems Become Free Skills](https://dailyupgradeai.com/articles/gemini-gems-become-free-skills.html)
 - [AI Agent Skill Files: Safety Check](https://dailyupgradeai.com/articles/ai-agents-skill-file-check.html)
 - [Claude Code in the Cloud: Key Lesson](https://dailyupgradeai.com/articles/claude-code-cloud-work-lesson.html)
 - [AI Agent Safety Check for Beginners](https://dailyupgradeai.com/articles/ai-agents-safety-check.html)

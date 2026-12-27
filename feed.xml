@@ -6,8 +6,10 @@
 <atom:link href="https://dailyupgradeai.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Beginner friendly AI news, tools, prompts and guides in simple words from Daily Upgrade AI.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 07:49:00 +0000</lastBuildDate>
-<item><title>AI Agents Are Steering Each Other. Check Every Skill File First.</title><link>https://dailyupgradeai.com/articles/ai-agents-skill-file-check.html</link>
+<lastBuildDate>Sun, 27 Dec 2026 01:10:00 +0000</lastBuildDate>
+<item><title>Gemini Gems Are Now Free Skills. Here Is How to Use Them.</title><link>https://dailyupgradeai.com/articles/gemini-gems-become-free-skills.html</link>
+<guid isPermaLink="true">https://dailyupgradeai.com/articles/gemini-gems-become-free-skills.html</guid><description>Google turned Gemini Gems into free Skills you can use in any chat. Find your old Gems, check your files, and create your first Skill in minutes.</description>
+<pubDate>Sun, 27 Dec 2026 01:10:00 +0000</pubDate><category>AI Tools</category></item><item><title>AI Agents Are Steering Each Other. Check Every Skill File First.</title><link>https://dailyupgradeai.com/articles/ai-agents-skill-file-check.html</link>
 <guid isPermaLink="true">https://dailyupgradeai.com/articles/ai-agents-skill-file-check.html</guid><description>Humans gave under 3% of directions to Anthropic agents in late October, and about 10,000 fake agent skills pushed malware this week. Here is the simple check before you install one.</description>
 <pubDate>Sat, 26 Dec 2026 07:49:00 +0000</pubDate><category>AI Security</category></item><item><title>Claude Code Creator Now Does 95% of His Work in the Cloud. Here Is the Lesson.</title><link>https://dailyupgradeai.com/articles/claude-code-cloud-work-lesson.html</link>
 <guid isPermaLink="true">https://dailyupgradeai.com/articles/claude-code-cloud-work-lesson.html</guid><description>Boris Cherny delegates whole chunks of work to Claude Code cloud sessions, Anthropic scanner helped patch 21,337 open source flaws, and AI agents still need clear limits.</description>

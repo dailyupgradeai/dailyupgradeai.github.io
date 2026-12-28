@@ -40,3 +40,8 @@ article p,article li,div p{color:#4b5565!important}
 header a:first-child{white-space:nowrap;font-weight:800;letter-spacing:-.02em}
 header img{width:40px;height:40px;object-fit:cover;border-radius:11px}
 main a[class*='cta'],main a[class*='primary']{background:var(--ink)!important;color:#fff!important;border-radius:999px!important;padding:.9rem 1.6rem!important;font-weight:700!important;text-decoration:none!important}
+/* v3 */
+[class*='stat'] span,[class*='stat'] div,[class*='trust'] span{color:#5b6472!important}
+section[class],div[class*='hero']{background-image:none!important}
+main section:first-of-type{background:linear-gradient(180deg,#fbfcff,#fff)!important}
+header>div,header nav{align-items:center}

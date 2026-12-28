@@ -83,6 +83,7 @@ Learn AI, best AI tools for beginners, free AI tools, ChatGPT prompts, Claude, G
 - [Pika for Beginners](https://dailyupgradeai.com/tools/pika/): Turn ideas and images into short AI video clips. Beginner score 4 of 5, free plan.
 - [HeyGen for Beginners](https://dailyupgradeai.com/tools/heygen/): AI avatar videos and video translation for business content. Beginner score 4 of 5, limited free.
 - [Plinda for Beginners](https://dailyupgradeai.com/tools/plinda/): Track which brands AI assistants mention and recommend across up to 9 AI platforms. Beginner score 4 of 5, free plan.
+- [VamiReverse for Security Teams](https://dailyupgradeai.com/tools/vamireverse/): Investigate suspicious files and produce evidence-linked reports. Beginner score 3 of 5, paid only by quotation.
 - [Midjourney for Beginners](https://dailyupgradeai.com/tools/midjourney/): High-quality AI art and images with a distinctive style. Beginner score 3 of 5, no free plan.
 
 ## New free AI tools

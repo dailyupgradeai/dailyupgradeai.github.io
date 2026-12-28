@@ -84,3 +84,10 @@ Learn AI, best AI tools for beginners, free AI tools, ChatGPT prompts, Claude, G
 - [Pika for Beginners](https://dailyupgradeai.com/tools/pika/): Turn ideas and images into short AI video clips. Beginner score 4 of 5, free plan.
 - [HeyGen for Beginners](https://dailyupgradeai.com/tools/heygen/): AI avatar videos and video translation for business content. Beginner score 4 of 5, limited free.
 - [Midjourney for Beginners](https://dailyupgradeai.com/tools/midjourney/): High-quality AI art and images with a distinctive style. Beginner score 3 of 5, no free plan.
+
+## New Free AI Tools
+- AI Prompt Improver: https://dailyupgradeai.com/free-tools/ai-prompt-improver/
+- AI Caption Generator: https://dailyupgradeai.com/free-tools/ai-caption-generator/
+- AI Hashtag Generator: https://dailyupgradeai.com/free-tools/ai-hashtag-generator/
+- AI Resume Bullet Generator: https://dailyupgradeai.com/free-tools/ai-resume-bullet-generator/
+- AI Email Writer: https://dailyupgradeai.com/free-tools/ai-email-writer/

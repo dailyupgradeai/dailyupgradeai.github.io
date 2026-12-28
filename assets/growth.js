@@ -22,3 +22,6 @@ document.getElementById('dua-form').onsubmit=function(e){e.preventDefault();var 
 
 (function(){if(document.querySelector('link[href="/assets/premium.css"]'))return;var l=document.createElement('link');l.rel='stylesheet';l.href='/assets/premium.css';document.head.appendChild(l);})();
 
+
+(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='/assets/premium.css?v=3';document.head.appendChild(l);})();
+

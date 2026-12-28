@@ -19,3 +19,6 @@ var nav=document.querySelector('nav');if(nav&&!nav.querySelector('a[href="/submi
 document.getElementById('dua-calc').onclick=function(){var h=+document.getElementById('dua-hours').value||0,r=+document.getElementById('dua-rate').value||0;var saved=h*0.4;document.getElementById('dua-roi').textContent='Saving 40% could free '+saved.toFixed(1)+' hrs/week, worth about $'+Math.round(saved*r*52).toLocaleString()+'/year.';};
 document.getElementById('dua-form').onsubmit=function(e){e.preventDefault();var em=document.getElementById('dua-email').value,g=document.getElementById('dua-goal').value;document.getElementById('dua-msg').textContent='Opening your email app to send the brief...';window.location.href='mailto:thedailyupgradeai@gmail.com?subject='+encodeURIComponent('Growth brief: '+g)+'&body='+encodeURIComponent('Hi Daily Upgrade AI,\n\nMy goal: '+g+'\nMy email: '+em+'\n\nPlease send next steps.');};
 })();
+
+(function(){if(document.querySelector('link[href="/assets/premium.css"]'))return;var l=document.createElement('link');l.rel='stylesheet';l.href='/assets/premium.css';document.head.appendChild(l);})();
+

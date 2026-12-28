@@ -21,6 +21,7 @@
 - [Newsletter Sponsor Template](https://dailyupgradeai.com/assets/downloads/newsletter-sponsor-template.md): Free sponsor headline, body, call to action and placement rules template.
 
 ## Latest articles
+- [Microsoft Copilot Chats: Sign In by December 31 or Lose Them](https://dailyupgradeai.com/articles/microsoft-copilot-chats-december-31-deadline.html): Microsoft says personal Copilot users must sign in to the updated app by December 31, 2026 to preserve eligible chats. Here is the 5 minute check.
 - [Gemini Gems Become Free Skills](https://dailyupgradeai.com/articles/gemini-gems-become-free-skills.html)
 - [AI Agent Skill Files: Safety Check](https://dailyupgradeai.com/articles/ai-agents-skill-file-check.html)
 - [Claude Code in the Cloud: Key Lesson](https://dailyupgradeai.com/articles/claude-code-cloud-work-lesson.html)

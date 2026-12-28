@@ -33,3 +33,10 @@ footer a{color:#eef2f8!important;text-decoration:none}footer a:hover{text-decora
 .dua-card{box-shadow:0 10px 30px rgba(11,18,32,.06)!important}
 :focus-visible{outline:3px solid #9db8ff;outline-offset:2px}
 @media(max-width:760px){main{padding:0 18px}section{padding-top:44px;padding-bottom:44px}h1{font-size:2.45rem!important}h2{font-size:1.85rem!important}nav{display:flex;flex-wrap:wrap;gap:2px}nav a{padding:.4rem .5rem;font-size:.9rem!important}article,[class*='card']{padding:22px!important}[class*='grid']{grid-template-columns:1fr!important}button,.btn,a[class*='btn']{justify-content:center}#dua-growth{padding:26px!important;margin:32px 0!important}footer{padding:52px 20px!important}}
+/* v2 contrast, hero, logo */
+body>div,main,main section{background-color:#fff!important}
+[class*='hero'],main>section:first-of-type{background:linear-gradient(180deg,#fbfcff 0,#ffffff 70%)!important}
+article p,article li,div p{color:#4b5565!important}
+header a:first-child{white-space:nowrap;font-weight:800;letter-spacing:-.02em}
+header img{width:40px;height:40px;object-fit:cover;border-radius:11px}
+main a[class*='cta'],main a[class*='primary']{background:var(--ink)!important;color:#fff!important;border-radius:999px!important;padding:.9rem 1.6rem!important;font-weight:700!important;text-decoration:none!important}

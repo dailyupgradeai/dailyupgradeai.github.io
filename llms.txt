@@ -21,7 +21,6 @@
 - [Newsletter Sponsor Template](https://dailyupgradeai.com/assets/downloads/newsletter-sponsor-template.md): Free sponsor headline, body, call to action and placement rules template.
 
 ## Latest articles
-- [Microsoft Copilot Chats: Sign In by December 31 or Lose Them](https://dailyupgradeai.com/articles/microsoft-copilot-chats-december-31-deadline.html): Microsoft says personal Copilot users must sign in to the updated app by December 31, 2026 to preserve eligible chats. Here is the 5 minute check.
 - [Gemini Gems Become Free Skills](https://dailyupgradeai.com/articles/gemini-gems-become-free-skills.html)
 - [AI Agent Skill Files: Safety Check](https://dailyupgradeai.com/articles/ai-agents-skill-file-check.html)
 - [Claude Code in the Cloud: Key Lesson](https://dailyupgradeai.com/articles/claude-code-cloud-work-lesson.html)
@@ -83,13 +82,12 @@ Learn AI, best AI tools for beginners, free AI tools, ChatGPT prompts, Claude, G
 - [Freepik AI for Beginners](https://dailyupgradeai.com/tools/freepik-ai/): AI images, video and design assets in one creative suite. Beginner score 4 of 5, free plan.
 - [Pika for Beginners](https://dailyupgradeai.com/tools/pika/): Turn ideas and images into short AI video clips. Beginner score 4 of 5, free plan.
 - [HeyGen for Beginners](https://dailyupgradeai.com/tools/heygen/): AI avatar videos and video translation for business content. Beginner score 4 of 5, limited free.
+- [Plinda for Beginners](https://dailyupgradeai.com/tools/plinda/): Track which brands AI assistants mention and recommend across up to 9 AI platforms. Beginner score 4 of 5, free plan.
 - [Midjourney for Beginners](https://dailyupgradeai.com/tools/midjourney/): High-quality AI art and images with a distinctive style. Beginner score 3 of 5, no free plan.
 
-## New Free AI Tools
-- AI Prompt Improver: https://dailyupgradeai.com/free-tools/ai-prompt-improver/
-- AI Caption Generator: https://dailyupgradeai.com/free-tools/ai-caption-generator/
-- AI Hashtag Generator: https://dailyupgradeai.com/free-tools/ai-hashtag-generator/
-- AI Resume Bullet Generator: https://dailyupgradeai.com/free-tools/ai-resume-bullet-generator/
-- AI Email Writer: https://dailyupgradeai.com/free-tools/ai-email-writer/
-
-- Leads and sponsor enquiries: https://dailyupgradeai.com/leads/
+## New free AI tools
+- [AI Prompt Improver](https://dailyupgradeai.com/free-tools/ai-prompt-improver/): Make better ChatGPT, Claude and Gemini prompts. Free, no signup, browser based.
+- [AI Caption Generator](https://dailyupgradeai.com/free-tools/ai-caption-generator/): Captions for Instagram, Facebook, LinkedIn and X. Free, no signup, browser based.
+- [AI Hashtag Generator](https://dailyupgradeai.com/free-tools/ai-hashtag-generator/): Relevant hashtags in one click. Free, no signup, browser based.
+- [AI Resume Bullet Generator](https://dailyupgradeai.com/free-tools/ai-resume-bullet-generator/): Strong CV bullet points with results. Free, no signup, browser based.
+- [AI Email Writer](https://dailyupgradeai.com/free-tools/ai-email-writer/): Professional email templates ready to copy. Free, no signup, browser based.

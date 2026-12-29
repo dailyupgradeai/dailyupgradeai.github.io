@@ -92,3 +92,7 @@ Learn AI, best AI tools for beginners, free AI tools, ChatGPT prompts, Claude, G
 - [AI Hashtag Generator](https://dailyupgradeai.com/free-tools/ai-hashtag-generator/): Relevant hashtags in one click. Free, no signup, browser based.
 - [AI Resume Bullet Generator](https://dailyupgradeai.com/free-tools/ai-resume-bullet-generator/): Strong CV bullet points with results. Free, no signup, browser based.
 - [AI Email Writer](https://dailyupgradeai.com/free-tools/ai-email-writer/): Professional email templates ready to copy. Free, no signup, browser based.
+
+## Latest article (29 December 2026)
+- Claude Desktop Removed a Hidden Device Check. Update Yours Today.: https://dailyupgradeai.com/articles/claude-desktop-hidden-device-check-removed.html
+  Anthropic turned off a hidden Claude Desktop device check and removed it in the December 28 update. Here is how to check your version in 2 minutes.

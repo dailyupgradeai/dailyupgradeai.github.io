@@ -5,7 +5,7 @@
 ## Key pages
 - [Daily Upgrade AI home](https://dailyupgradeai.com/): Visitor hub with 6 numbered sections: daily newsletter, AI Tools Radar directory, free interactive tools, templates library, guides and prompts, submit and sponsor. Includes tools-covered strip, latest issue and archive links, and why readers start here.
 - [AI News and Guides](https://dailyupgradeai.com/news.html): Latest AI news explainers and beginner guides.
-- [AI Tools Radar Directory](https://dailyupgradeai.com/tools/): 35 hand-checked AI tools for beginners with free plan, pricing and beginner score.
+- [AI Tools Radar Directory](https://dailyupgradeai.com/tools/): 37 hand-checked AI tools for beginners with free plan, pricing and beginner score.
 - [Free AI Templates](https://dailyupgradeai.com/templates/): 30 beginner prompts, 7-day checklist, prompt library and content calendar downloads.
 - [Free AI Tools Hub](https://dailyupgradeai.com/free-tools/): AI Tool Finder, Prompt Builder, comparison selector, study plan generator and sponsor calculator.
 - [Submit Your AI Tool](https://dailyupgradeai.com/submit/): Free, $10 priority and $49 featured AI tool listings.
@@ -86,6 +86,8 @@ Learn AI, best AI tools for beginners, free AI tools, ChatGPT prompts, Claude, G
 - [VamiReverse for Security Teams](https://dailyupgradeai.com/tools/vamireverse/): Investigate suspicious files and produce evidence-linked reports. Beginner score 3 of 5, paid only by quotation.
 - [Midjourney for Beginners](https://dailyupgradeai.com/tools/midjourney/): High-quality AI art and images with a distinctive style. Beginner score 3 of 5, no free plan. - [EzVisualizer for Beginners](https://dailyupgradeai.com/tools/ezvisualizer/): Free browser audio visualizer that turns MP3 and WAV songs into animated music videos. Beginner score 4 of 5, free plan. - [RMA for Beginners](https://dailyupgradeai.com/tools/rma/): Open-source remote workspace for Claude Code and Codex coding agents. Beginner score 3 of 5, free plan.
 - [Postgale for Beginners](https://dailyupgradeai.com/tools/postgale/): Lets AI agents publish to 10 social networks through a hosted MCP server and REST API, with optional human approval. Beginner score 3 of 5, 7-day free trial.
+- [H3 Video Generator for Beginners](https://dailyupgradeai.com/tools/h3-video-generator/): Turns a prompt or photo into a short AI video clip in the browser. Beginner score 4 of 5, free trial.
+- [ImgToVideoAI for Beginners](https://dailyupgradeai.com/tools/imgtovideoai/): Turn any photo into an AI video in seconds, HD up to 1080p, no sign-up required. Beginner score 4 of 5, free to try.
 
 ## New free AI tools
 - [AI Prompt Improver](https://dailyupgradeai.com/free-tools/ai-prompt-improver/): Make better ChatGPT, Claude and Gemini prompts. Free, no signup, browser based.

@@ -101,3 +101,4 @@ Learn AI, best AI tools for beginners, free AI tools, ChatGPT prompts, Claude, G
 - Claude and Gemini Are Catching ChatGPT. Which AI Should Beginners Use in 2027?: https://dailyupgradeai.com/articles/claude-gemini-catching-chatgpt-beginners-2027.html
   ChatGPT still leads, but Claude and Gemini grew much faster in web visits. Here is a simple way for beginners to choose the right AI in 2027.
 - Claude Desktop Removed a Hidden Device Check. Update Yours Today.: https://dailyupgradeai.com/articles/claude-desktop-hidden-device-check-removed.html
+- Daily Upgrade AI Studio: https://dailyupgradeai.com/studio/ (newsletter website setup, AI automation setup, featured tool listing)

@@ -103,3 +103,5 @@ Learn AI, best AI tools for beginners, free AI tools, ChatGPT prompts, Claude, G
 - Claude Desktop Removed a Hidden Device Check. Update Yours Today.: https://dailyupgradeai.com/articles/claude-desktop-hidden-device-check-removed.html
 - Daily Upgrade AI Studio: https://dailyupgradeai.com/studio/ (newsletter website setup, AI automation setup, featured tool listing)
 - [VamiGuard](https://dailyupgradeai.com/tools/vamiguard/): Privacy extension for safer browsing. Beginner score 3 of 5.
+- [ToAPIs](https://dailyupgradeai.com/tools/toapis/): Free Community Listing, Coding. Beginner score 3 of 5.
+- [VamiThreat](https://dailyupgradeai.com/tools/vamithreat/): Free Community Listing, Coding. Beginner score 3 of 5.

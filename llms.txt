@@ -117,6 +117,7 @@ Learn AI, best AI tools for beginners, free AI tools, ChatGPT prompts, Claude, G
 - [Landing Page Design](https://dailyupgradeai.com/studio/landing-page-design/): Landing page design that explains your offer clearly and turns visitors into leads or buyers. Price from $99.
 - [AI Chatbot Setup](https://dailyupgradeai.com/studio/ai-chatbot-setup/): AI chatbot setup for your website to answer common questions and capture leads. Price from $149.
 - [AI Automation Setup](https://dailyupgradeai.com/studio/ai-automation-setup/): AI automation setup for content, email, leads and daily business tasks. Price from $149.
+- [Demo AI Agent](https://dailyupgradeai.com/studio/demo-agent/): Try a demo Business Reply Agent. Custom AI agent setup from $149, human approval before sending.
 - [SEO Setup](https://dailyupgradeai.com/studio/seo-setup/): SEO setup with keywords, schema, sitemap, internal links and Google indexing basics. Price from $149.
 - [Featured Tool Listing](https://dailyupgradeai.com/studio/featured-tool-listing/): Featured listing on Daily Upgrade AI Tools Radar for 30 days, newsletter mention and social share. Price $49 one-time.
 - [Micro SaaS Development](https://dailyupgradeai.com/studio/micro-saas-development/): Small SaaS and web tool development, calculators, generators and dashboards. Price from $299.

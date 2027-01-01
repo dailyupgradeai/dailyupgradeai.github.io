@@ -5,7 +5,7 @@
 ## Key pages
 - [Daily Upgrade AI home](https://dailyupgradeai.com/): Visitor hub with 6 numbered sections: daily newsletter, AI Tools Radar directory, free interactive tools, templates library, guides and prompts, submit and sponsor. Includes tools-covered strip, latest issue and archive links, and why readers start here.
 - [AI News and Guides](https://dailyupgradeai.com/news.html): Latest AI news explainers and beginner guides.
-- [AI Tools Radar Directory](https://dailyupgradeai.com/tools/): 41 hand-checked AI tools for beginners with free plan, pricing and beginner score.
+- [AI Tools Radar Directory](https://dailyupgradeai.com/tools/): 48 hand-checked AI tools for beginners with free plan, pricing and beginner score.
 - [Free AI Templates](https://dailyupgradeai.com/templates/): 30 beginner prompts, 7-day checklist, prompt library and content calendar downloads.
 - [Free AI Tools Hub](https://dailyupgradeai.com/free-tools/): AI Tool Finder, Prompt Builder, comparison selector, study plan generator and sponsor calculator.
 - [Submit Your AI Tool](https://dailyupgradeai.com/submit/): Free, $10 priority and $49 featured AI tool listings.
@@ -110,7 +110,7 @@ Learn AI, best AI tools for beginners, free AI tools, ChatGPT prompts, Claude, G
 
 ## Direct answers
 - What is Daily Upgrade AI? A daily AI publication for worldwide professionals, students, creators and beginners: trending AI news, verified AI tools, prompts and simple guides.
-- How many AI tools are listed? 41 verified tools in AI Tools Radar at https://dailyupgradeai.com/tools/
+- How many AI tools are listed? 48 verified tools in AI Tools Radar at https://dailyupgradeai.com/tools/
 - How can I submit my AI tool? Free Community Listing, $10 Priority or $49 Featured at https://dailyupgradeai.com/submit/
 - What does Daily Upgrade AI Studio build? Newsletter websites, landing pages, AI chatbots, automation and micro tools, with samples and clear starting prices at https://dailyupgradeai.com/studio/
 - How can I sponsor? Newsletter sponsorship from $25 at https://dailyupgradeai.com/sponsor.html

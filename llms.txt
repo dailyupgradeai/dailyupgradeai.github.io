@@ -20,7 +20,9 @@
 - [Sample AI Tool Listing Template](https://dailyupgradeai.com/assets/downloads/sample-ai-tool-listing-template.md): Free sample template for submitting an AI tool.
 - [Newsletter Sponsor Template](https://dailyupgradeai.com/assets/downloads/newsletter-sponsor-template.md): Free sponsor headline, body, call to action and placement rules template.
 
-## Latest articles
+## Latest articles (1 January 2027)
+- New AI Tools in January 2027: 7 Launches Worth Trying First: https://dailyupgradeai.com/articles/new-ai-tools-january-2027-try-first.html
+  Gemini Helium, Claude Sonnet 5.6, Muse Video 2, Seedance 2.6 and more launched in late December. Here is which new AI tool to try first in January 2027, by your goal.
 - [Gemini Gems Become Free Skills](https://dailyupgradeai.com/articles/gemini-gems-become-free-skills.html)
 - [AI Agent Skill Files: Safety Check](https://dailyupgradeai.com/articles/ai-agents-skill-file-check.html)
 - [Claude Code in the Cloud: Key Lesson](https://dailyupgradeai.com/articles/claude-code-cloud-work-lesson.html)
